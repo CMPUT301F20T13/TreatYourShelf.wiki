@@ -7,7 +7,7 @@
 
 |**User Interface Mockups and Storyboard Sequences**||
 |--|--|
-|Description|Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered.<br><br>Team Members:Anthony&nbsp;LukeKevin|
+|Description|Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered.<br><br>Team Members:Anthony, Luke, Kevin|
 |Story Points|8|
 |Risk Level|Medium|
 |Rationale|Gives both the group and the TA's a general idea of what the UI of the application to looks like. Also shows that the requirements for the project are covered.|
