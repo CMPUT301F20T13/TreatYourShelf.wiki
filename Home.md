@@ -1,9 +1,11 @@
-Welcome to the TreatYourShelf wiki!
+# Welcome to the TreatYourShelf wiki!
 
-A project by:
-Joshua Patrick: jjpatric
-Luke Kapeluck: Stalfoes
-Anthony Dmytryshyn: AnthonyMarkD
-Tina Do: tidoot
-Charlie Chen: yc6chen
-Kevin Wedage: kdwedage
+<p>
+A project by:<br>
+Joshua Patrick: jjpatric<br>
+Luke Kapeluck: Stalfoes<br>
+Anthony Dmytryshyn: AnthonyMarkD<br>
+Tina Do: tidoot<br>
+Charlie Chen: yc6chen<br>
+Kevin Wedage: kdwedage<br>
+</p>
