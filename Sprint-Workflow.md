@@ -15,7 +15,6 @@
 * Charlie: My Books
 * Kevin: Search Screen
 
-
 # **October 26 - November 1**
 * Distribute and work on the rest of the user interface mockups
 * Implement navigation between mockups and some functionality
@@ -26,5 +25,20 @@
 * Charlie: Add Book, Edit Book
 * Kevin: Sign Up, Log in
 
+
+# **November 2 - November 8**
+
+# **November 9 - November 15**
+~Reading Week~
+
+# **November 16 - November 22**
+* Storyboard distribution:
+
+* Anthony: 08.01.01, 08.02.01, 08.02.01
+* Luke: 02.01.01, 02.02.01, 02.03.01
+* Tina: 7.01.01, US 7.02.01, 06.01.01, 06.02.01, 06.03.01
+* Joshua: 01.04.01, 01.04.01
+* Charlie: 03.01.01, 03.02.01
+* Kevin: 04.03.01, 05.03.01
 
 
