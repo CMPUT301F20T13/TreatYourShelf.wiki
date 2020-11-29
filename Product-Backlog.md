@@ -75,19 +75,12 @@
 |Risk Level|High|
 |Rationale|Provide the user with a unique profile that identifies them from other users and obtain a personal library in which the user may add their own books. Additionally, provides the user a way to contact other users|
 
-|**US 02.03.01**||
-|--|--|
-|Description|As an owner or borrower, I want to retrieve and show the profile of a presented username.<br>Button to bring up a search bar, search bar presents auto-filled suggestions based on what's being typed. User has to select from that list of available usernames (or type it all in). Profile is presented with that information.<br>|
-|Story Points|5|
-|Risk Level|Medium|
-|Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
-
 |**US 02.02.01**||
 |--|--|
-|Description|As an owner or borrower, I want to edit the contact information in my profile.<br>Button to bring up a search bar, search bar presents auto-filled suggestions based on what's being typed. User has to select from that list of available usernames (or type it all in). Profile is presented with that information.<br>|
-|Story Points|5|
+|Description|As an owner or borrower, I want to edit the contact information in my profile.<br>|
+|Story Points|2|
 |Risk Level|Medium|
-|Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
+|Rationale|Able to view the profile, and edit the contact information. Database and view updates accordingly.|
 
 |**US 02.03.01**||
 |--|--|
@@ -95,6 +88,20 @@
 |Story Points|5|
 |Risk Level|Medium|
 |Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
+
+|**US 03.01.01**||
+|--|--|
+|Description|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.<br>On a borrowing section of the app, a user can view all books filtered by the keyword that the fill the requirements above.<br>|
+|Story Points|3|
+|Risk Level|Medium|
+|Rationale|Allows the user to search for certain books that are available, based on keywords. This will make it easier for borrowers to find the books that they wish to read.|
+
+|**US 03.02.01**||
+|--|--|
+|Description|As a borrower, I want search results to show each book with its description, owner username, and status.<br>|
+|Story Points|3|
+|Risk Level|High|
+|Rationale|Allow the user to search for a particular book and view a list of results based on the users search prompt|
 
 |**US 04.01.01**||
 |--|--|
@@ -124,26 +131,12 @@
 |Risk Level|High|
 |Rationale|Allow the user to view the number of requests for a particular owned book in their library|
 
-|**US 07.01.01**||
-|--|--|
-|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
-|Story Points|0|
-|Risk Level|High|
-|Rationale|Allows the borrower to update the status of their borrowed book as available using the camera on a real-world book copy, and removing it from their borrowed book list.|
-
 |**US 05.01.01**||
 |--|--|
 |Description|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)<br>Accepted request changes from requested to accepted. All other requests are removed. Adding functionality to the requested views from US 04.04.01.<br>|
 |Story Points|3|
 |Risk Level|High|
 |Rationale|Allow the user to choose only one request to accept while declining others, update the status of their book and loan the book to the user with the accepted request.|
-
-|**US 07.02.01**||
-|--|--|
-|Description|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
-|Story Points|0|
-|Risk Level|High|
-|Rationale|Allow the user to quickly update the status of their owned book from their personal digital library as available using the camera on a real-world book copy|
 
 |**US 05.02.01**||
 |--|--|
@@ -159,33 +152,12 @@
 |Risk Level|High|
 |Rationale|Notify the user of an accepted request status change of a book and may prompt a response from the user|
 
-|**US 03.01.01**||
-|--|--|
-|Description|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.<br>On a borrowing section of the app, a user can view all books filtered by the keyword that the fill the requirements above.<br>|
-|Story Points|3|
-|Risk Level|Medium|
-|Rationale|Allows the user to search for certain books that are available, based on keywords. This will make it easier for borrowers to find the books that they wish to read.|
-
 |**US 05.04.01**||
 |--|--|
 |Description|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.<br><br>See US 05.03.01 for the event.<br>|
 |Story Points|5|
 |Risk Level|High|
 |Rationale|Provide the user with an overview of their requested and accepted books with descriptions|
-
-|**US 03.02.01**||
-|--|--|
-|Description|As a borrower, I want search results to show each book with its description, owner username, and status.<br>|
-|Story Points|3|
-|Risk Level|High|
-|Rationale|Allow the user to search for a particular book and view a list of results based on the users search prompt|
-
-|**US 08.01.01**||
-|--|--|
-|Description|As an owner, I want to optionally attach a photograph to a book of mine.<br><br>|
-|Story Points|8|
-|Risk Level|Low|
-|Rationale|Allows the user to provide a visual representation of their owned book for other users or themselves to view|
 
 |**US 06.01.01**||
 |--|--|
@@ -207,6 +179,27 @@
 |Story Points|3|
 |Risk Level|Medium|
 |Rationale|Provides the user with an overview of the books they have borrowed and allows them to keep track of their borrowed books.|
+
+|**US 07.01.01**||
+|--|--|
+|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
+|Story Points|0|
+|Risk Level|High|
+|Rationale|Allows the borrower to update the status of their borrowed book as available using the camera on a real-world book copy, and removing it from their borrowed book list.|
+
+|**US 07.02.01**||
+|--|--|
+|Description|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
+|Story Points|0|
+|Risk Level|High|
+|Rationale|Allow the user to quickly update the status of their owned book from their personal digital library as available using the camera on a real-world book copy|
+
+|**US 08.01.01**||
+|--|--|
+|Description|As an owner, I want to optionally attach a photograph to a book of mine.<br><br>|
+|Story Points|8|
+|Risk Level|Low|
+|Rationale|Allows the user to provide a visual representation of their owned book for other users or themselves to view|
 
 |**US 08.02.01**||
 |--|--|
