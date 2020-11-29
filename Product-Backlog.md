@@ -47,33 +47,12 @@
 |Risk Level|Medium|
 |Rationale|Allow a complete overview of the book's statuses and details to the user|
 
-|**US 04.01.01**||
-|--|--|
-|Description|As a borrower, I want to request a book that is not currently accepted or borrowed.<br>Implementation details are up to you.&nbsp;<br>|
-|Story Points|3|
-|Risk Level|High|
-|Rationale|Allow users to request available books from others|
-
 |**US 01.05.01**||
 |--|--|
 |Description|As an owner, I want to view a list of all my books, filtered by status.<br><br>|
 |Story Points|3|
 |Risk Level|Low|
 |Rationale|Provide a functional overview of books that are available or not available to be borrowed from the users library|
-
-|**US 04.02.01**||
-|--|--|
-|Description|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.<br>Separate list, populated by books you have requested.<br>|
-|Story Points|3|
-|Risk Level|Medium|
-|Rationale|Provide an overview of the books currently borrowed by the user and their descriptions|
-
-|**US 07.01.01**||
-|--|--|
-|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
-|Story Points|0|
-|Risk Level|High|
-|Rationale|Allows the borrower to update the status of their borrowed book as available using the camera on a real-world book copy, and removing it from their borrowed book list.|
 
 |**US 01.06.01**||
 |--|--|
@@ -82,19 +61,61 @@
 |Risk Level|Medium|
 |Rationale|Allow the user to make changes or view their owned book descriptions|
 
-|**US 04.03.01**||
-|--|--|
-|Description|As an owner, I want to be notified of a request.<br>Owner gets a notification of a request. Push notification.<br>|
-|Story Points|5|
-|Risk Level|High|
-|Rationale|Notify the user of a requested status change of a book and may prompt a response from the user|
-
 |**US 01.07.01**||
 |--|--|
 |Description|As an owner, I want to delete a book in my books.<br>Working the team member on US 01.06.01 to add the delete button in the edit Fragment.<br>|
 |Story Points|1|
 |Risk Level|Medium|
 |Rationale|Allow the user to remove a book and its details from their digital app library|
+
+|**US 02.01.01**||
+|--|--|
+|Description|As an owner or borrower, I want a profile with a unique username and my contact information.<br>User should see a log in screen upon loading the app. User can log in or sign up.<br>Logging in:<br>Load the app with the stored profile. Gets from databaseSigning up:Create a unique profile. Stores information in database.Loads app up with stored profile.This user story does not including profile editing or viewing.<br>|
+|Story Points|8|
+|Risk Level|High|
+|Rationale|Provide the user with a unique profile that identifies them from other users and obtain a personal library in which the user may add their own books. Additionally, provides the user a way to contact other users|
+
+|**US 02.03.01**||
+|--|--|
+|Description|As an owner or borrower, I want to retrieve and show the profile of a presented username.<br>Button to bring up a search bar, search bar presents auto-filled suggestions based on what's being typed. User has to select from that list of available usernames (or type it all in). Profile is presented with that information.<br>|
+|Story Points|5|
+|Risk Level|Medium|
+|Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
+
+|**US 02.02.01**||
+|--|--|
+|Description|As an owner or borrower, I want to edit the contact information in my profile.<br>Button to bring up a search bar, search bar presents auto-filled suggestions based on what's being typed. User has to select from that list of available usernames (or type it all in). Profile is presented with that information.<br>|
+|Story Points|5|
+|Risk Level|Medium|
+|Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
+
+|**US 02.03.01**||
+|--|--|
+|Description|As an owner or borrower, I want to retrieve and show the profile of a presented username.<br>Button to bring up a search bar, search bar presents auto-filled suggestions based on what's being typed. User has to select from that list of available usernames (or type it all in). Profile is presented with that information.<br>|
+|Story Points|5|
+|Risk Level|Medium|
+|Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
+
+|**US 04.01.01**||
+|--|--|
+|Description|As a borrower, I want to request a book that is not currently accepted or borrowed.<br>Implementation details are up to you.&nbsp;<br>|
+|Story Points|3|
+|Risk Level|High|
+|Rationale|Allow users to request available books from others|
+
+|**US 04.02.01**||
+|--|--|
+|Description|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.<br>Separate list, populated by books you have requested.<br>|
+|Story Points|3|
+|Risk Level|Medium|
+|Rationale|Provide an overview of the books currently borrowed by the user and their descriptions|
+
+|**US 04.03.01**||
+|--|--|
+|Description|As an owner, I want to be notified of a request.<br>Owner gets a notification of a request. Push notification.<br>|
+|Story Points|5|
+|Risk Level|High|
+|Rationale|Notify the user of a requested status change of a book and may prompt a response from the user|
 
 |**US 04.04.01**||
 |--|--|
@@ -103,12 +124,12 @@
 |Risk Level|High|
 |Rationale|Allow the user to view the number of requests for a particular owned book in their library|
 
-|**US 02.01.01**||
+|**US 07.01.01**||
 |--|--|
-|Description|As an owner or borrower, I want a profile with a unique username and my contact information.<br>User should see a log in screen upon loading the app. User can log in or sign up.<br>Logging in:<br>Load the app with the stored profile. Gets from databaseSigning up:Create a unique profile. Stores information in database.Loads app up with stored profile.This user story does not including profile editing or viewing.<br>|
-|Story Points|8|
+|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
+|Story Points|0|
 |Risk Level|High|
-|Rationale|Provide the user with a unique profile that identifies them from other users and obtain a personal library in which the user may add their own books. Additionally, provides the user a way to contact other users|
+|Rationale|Allows the borrower to update the status of their borrowed book as available using the camera on a real-world book copy, and removing it from their borrowed book list.|
 
 |**US 05.01.01**||
 |--|--|
@@ -124,26 +145,12 @@
 |Risk Level|High|
 |Rationale|Allow the user to quickly update the status of their owned book from their personal digital library as available using the camera on a real-world book copy|
 
-|**US 02.02.01**||
-|--|--|
-|Description|As an owner or borrower, I want to edit the contact information in my profile.<br><br>|
-|Story Points|2|
-|Risk Level|Low|
-|Rationale|Allow the user to make changes to their user profile should their contact information be changed|
-
 |**US 05.02.01**||
 |--|--|
 |Description|As an owner, I want to decline a request on one of my books.<br>Doing exactly what the US 05.01.01 does, but only for one book.<br>|
 |Story Points|2|
 |Risk Level|Low|
 |Rationale|Allow the user to decide which request on their book to decline |
-
-|**US 02.03.01**||
-|--|--|
-|Description|As an owner or borrower, I want to retrieve and show the profile of a presented username.<br>Button to bring up a search bar, search bar presents auto-filled suggestions based on what's being typed. User has to select from that list of available usernames (or type it all in). Profile is presented with that information.<br>|
-|Story Points|5|
-|Risk Level|Medium|
-|Rationale|Allow the user to search for a particular user to request a book from or view their contact information|
 
 |**US 05.03.01**||
 |--|--|
