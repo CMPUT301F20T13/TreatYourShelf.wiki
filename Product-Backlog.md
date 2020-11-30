@@ -12,7 +12,7 @@
 |Risk Level|Medium|
 |Rationale|Gives both the group and the TA's a general idea of what the UI of the application to looks like. Also shows that the requirements for the project are covered.|
 
-|**UML Diagram**||
+|**UML Diagram**|Completed|
 |--|--|
 |Description|Document your initial object-oriented analysis using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships. Add notes if the purpose of a class, interface, or relationship is likely not clear to an outsider. The diagram(s) will likely evolve.<br><br>Team members: Joshua, Charlie, Tina|
 |Story Points|8|
