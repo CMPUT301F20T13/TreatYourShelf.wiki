@@ -44,7 +44,6 @@
 
 # **November 23 - November 29**
 * Complete the rest of the storyboards and further integration
-* 
 * Anthony: integration & storyboard interface
 * Luke: UI Tests 
 * Tina: UI Tests, updating git wiki
