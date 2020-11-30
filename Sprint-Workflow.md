@@ -15,6 +15,7 @@
 * Charlie: My Books
 * Kevin: Search Screen
 
+
 # **October 26 - November 1**
 * Distribute and work on the rest of the user interface mockups
 * Implement navigation between mockups and some functionality
@@ -41,4 +42,12 @@
 * Charlie: 03.01.01, 03.02.01
 * Kevin: 04.03.01, 05.03.01
 
-
+# **November 23 - November 29**
+* Complete the rest of the storyboards and further integration
+* 
+* Anthony: integration & storyboard interface
+* Luke: UI Tests 
+* Tina: UI Tests, updating git wiki
+* Joshua: UML diagram updates, video demo
+* Charlie: Commenting code
+* Kevin: 
